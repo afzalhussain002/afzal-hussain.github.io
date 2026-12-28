@@ -14,11 +14,11 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --background: #f7f5f0;
+      --background: #263f55;
       --foreground: #252720;
       --muted: #77796f;
       --muted-bg: #efeee8;
-      --card: #fbfaf7;
+      --card: #263f55;
       --border: #deddd4;
       --primary: #566b57;
       --primary-dark: #405743;
@@ -169,6 +169,185 @@
       *,*::before,*::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
       .reveal { opacity: 1; transform: none; }
     }
+    /* MATTE BLUE THEME — WHITE TEXT */
+
+:root {
+    --background: #263f55;
+    --foreground: #ffffff;
+    --muted: #e2eaf0;
+    --muted-bg: #2c485f;
+    --card: #304f68;
+    --border: rgba(255,255,255,0.20);
+
+    --primary: #8eaa96;
+    --primary-dark: #72947d;
+
+    --secondary: #405d75;
+    --secondary-foreground: #ffffff;
+
+    --clay: #ffffff;
+    --ink: #203648;
+    --ink-foreground: #ffffff;
+
+    --shadow: 0 18px 50px rgba(0,0,0,0.18);
+}
+
+/* Main background and typography */
+body {
+    background: var(--background);
+    color: #ffffff;
+}
+
+/* Navigation header */
+.site-header {
+    background: rgba(38,63,85,0.94);
+    border-bottom-color: rgba(255,255,255,0.18);
+}
+
+.brand,
+.nav a,
+.nav a:hover,
+.nav a.active {
+    color: #ffffff;
+}
+
+.nav a.active {
+    background: var(--secondary);
+}
+
+/* Main headings and text */
+h1,
+h2,
+h3,
+.role,
+.summary,
+.facts dt,
+.facts dd,
+.section-heading h2,
+.eyebrow,
+.period,
+.organisation,
+.points li,
+.subheading,
+.pill-list li,
+.interest-list li,
+.interest-list span,
+.cert-card strong,
+.cert-card small,
+.note,
+.scroll-cue {
+    color: #ffffff;
+}
+
+/* Supporting text */
+.summary,
+.points li,
+.subheading,
+.cert-card small,
+.facts dt,
+.scroll-cue {
+    color: #e2eaf0;
+}
+
+/* Sections */
+.section.tinted {
+    background: var(--muted-bg);
+}
+
+/* Timeline and content cards */
+.timeline-card,
+.pill-list li,
+.cert-card {
+    background: var(--card);
+    color: #ffffff;
+    border-color: var(--border);
+}
+
+.timeline-card h3,
+.cert-card strong {
+    color: #ffffff;
+}
+
+/* Buttons */
+.button-primary,
+.header-email {
+    color: #ffffff;
+    background: #587b69;
+}
+
+.button-primary:hover,
+.header-email:hover {
+    background: #6c917d;
+}
+
+.button-outline {
+    color: #ffffff;
+    background: #304f68;
+    border-color: var(--border);
+}
+
+.button-outline:hover {
+    color: #ffffff;
+    background: #405d75;
+}
+
+/* Tags and icons */
+.note,
+.award-icon {
+    color: #ffffff;
+    background: var(--secondary);
+}
+
+/* Portrait */
+.portrait {
+    background: #304f68;
+    color: #ffffff;
+    border-color: var(--border);
+}
+
+.portrait-fallback {
+    color: #ffffff;
+    background: linear-gradient(
+        145deg,
+        #405d75,
+        #263f55
+    );
+}
+
+/* Contact section */
+.contact {
+    background: #203648;
+    color: #ffffff;
+}
+
+.contact .eyebrow,
+.contact-label,
+.contact-footer {
+    color: #e2eaf0;
+}
+
+.contact-card {
+    border-color: rgba(255,255,255,0.22);
+}
+
+.contact-card:hover {
+    background: rgba(255,255,255,0.09);
+}
+
+/* Decorative elements */
+.heading-rule,
+.points li::before {
+    background: rgba(255,255,255,0.55);
+}
+
+.timeline-dot {
+    background: #8eaa96;
+}
+
+.timeline-dot,
+.tinted .timeline-dot {
+    box-shadow: 0 0 0 5px var(--muted-bg);
+}
   </style>
 </head>
 <body>
@@ -237,8 +416,8 @@
         <div class="section-heading reveal"><p class="eyebrow">01</p><h2>Education and Qualifications</h2><div class="heading-rule"></div></div>
         <div>
           <ol class="timeline">
-            <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal"><p class="period">September 2025 – Present</p><h3>PhD in Environmental Chemistry</h3><p class="organisation">University of Bath · Bath, UK</p><ul class="points"><li>Fully funded University Research Studentship Award (URSA).</li><li>Project: One Health evaluation of impacts from pharmaceuticals on ecosystem health, developing novel strategies to reduce exposure.</li></ul></article></li>
-            <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:80ms"><p class="period">September 2022 – September 2023</p><h3>MSc Analytical and Forensic Chemistry</h3><p class="organisation">University of Hull · Hull, UK</p><ul class="points"><li>Graduated with Merit.</li><li>Research project: Evaluating physical structure of chemicals in drug using FT-IR coupled with PCA and SIMCA.</li></ul></article></li>
+            <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal"><p class="period">September 2025 – Present</p><h3>PhD in Environmental Chemistry</h3><p class="organisation">University of Bath · Bath, UK</p><ul class="points"><li>Fully funded University Research Studentship Award (URSA).</li><li>One Health evaluation of impacts from pharmaceuticals on ecosystem health, developing novel strategies to reduce exposure.</li><li>Wastewater-Based Epidemiolody for public health monitoring.</li></ul></article></li>
+            <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:80ms"><p class="period">September 2022 – September 2023</p><h3>MSc Analytical and Forensic Chemistry</h3><p class="organisation">University of Hull · Hull, UK</p><ul class="points"><li>Great understanding of analytical techniques and forensic analysis.</li><li>Research project: Evaluating physical structure of chemicals in drug using FT-IR coupled with PCA and SIMCA.</li></ul></article></li>
             <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:160ms"><p class="period">2019</p><h3>BSc in Chemistry</h3><p class="organisation">National University · Bangladesh</p><ul class="points"><li>Undergraduate project: Extraction and identification of active molecules from herbs and spices using GC–MS.</li></ul></article></li>
           </ol>
         </div>
@@ -265,9 +444,8 @@
           <ol class="timeline">
             <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal"><p class="period">February 2024 – September 2024</p><h3>Quality Control Analyst</h3><p class="organisation">Reckitt · Kingston upon Hull, UK</p><ul class="points"><li>Performed quality-control testing in a GMP laboratory.</li><li>Used HPLC, UV, Karl Fischer, FT-IR and dissolution techniques.</li><li>Worked with Thermo Chromeleon and SAP systems.</li></ul></article></li>
             <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:80ms"><p class="period">October 2024 – March 2025</p><h3>KTP Associate – Analytical Chemist</h3><p class="organisation">University of Plymouth / ADS Laboratories · Paignton, UK</p><ul class="points"><li>Supported analytical method development for cannabinoid testing in cosmetics and food supplements.</li><li>Worked within an Innovate UK Knowledge Transfer Partnership.</li></ul></article></li>
-            <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:160ms"><p class="period">October 2022 – [add end date]</p><h3>Production Operative</h3><p class="organisation">Bright Blue Foods · Hull, UK</p><ul class="points"><li>Part-time production role alongside postgraduate study.</li></ul></article></li>
+            <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:160ms"><p class="period">October 2022 – February 2023 </p><h3>Production Operative</h3><p class="organisation">Bright Blue Foods · Hull, UK</p><ul class="points"><li>Part-time production role alongside postgraduate study.</li></ul></article></li>
             <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:240ms"><p class="period">July 2021 – January 2022</p><h3>Compliance Officer / Student Service Advisor</h3><p class="organisation">Right Way Consultancy · Sylhet, Bangladesh</p></article></li>
-            <li class="timeline-item"><span class="timeline-dot"></span><article class="timeline-card reveal" style="--delay:320ms"><p class="period">February 2022 – July 2022</p><h3>Support Worker</h3><p class="organisation">The Doctor’s Diagnostic &amp; Consultation Centre · Bangladesh</p></article></li>
           </ol>
         </div>
       </div>
