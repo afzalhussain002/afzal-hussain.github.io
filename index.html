@@ -169,6 +169,185 @@
       *,*::before,*::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
       .reveal { opacity: 1; transform: none; }
     }
+    /* MATTE BLUE THEME — WHITE TEXT */
+
+:root {
+    --background: #263f55;
+    --foreground: #ffffff;
+    --muted: #e2eaf0;
+    --muted-bg: #2c485f;
+    --card: #304f68;
+    --border: rgba(255,255,255,0.20);
+
+    --primary: #8eaa96;
+    --primary-dark: #72947d;
+
+    --secondary: #405d75;
+    --secondary-foreground: #ffffff;
+
+    --clay: #ffffff;
+    --ink: #203648;
+    --ink-foreground: #ffffff;
+
+    --shadow: 0 18px 50px rgba(0,0,0,0.18);
+}
+
+/* Main background and typography */
+body {
+    background: var(--background);
+    color: #ffffff;
+}
+
+/* Navigation header */
+.site-header {
+    background: rgba(38,63,85,0.94);
+    border-bottom-color: rgba(255,255,255,0.18);
+}
+
+.brand,
+.nav a,
+.nav a:hover,
+.nav a.active {
+    color: #ffffff;
+}
+
+.nav a.active {
+    background: var(--secondary);
+}
+
+/* Main headings and text */
+h1,
+h2,
+h3,
+.role,
+.summary,
+.facts dt,
+.facts dd,
+.section-heading h2,
+.eyebrow,
+.period,
+.organisation,
+.points li,
+.subheading,
+.pill-list li,
+.interest-list li,
+.interest-list span,
+.cert-card strong,
+.cert-card small,
+.note,
+.scroll-cue {
+    color: #ffffff;
+}
+
+/* Supporting text */
+.summary,
+.points li,
+.subheading,
+.cert-card small,
+.facts dt,
+.scroll-cue {
+    color: #e2eaf0;
+}
+
+/* Sections */
+.section.tinted {
+    background: var(--muted-bg);
+}
+
+/* Timeline and content cards */
+.timeline-card,
+.pill-list li,
+.cert-card {
+    background: var(--card);
+    color: #ffffff;
+    border-color: var(--border);
+}
+
+.timeline-card h3,
+.cert-card strong {
+    color: #ffffff;
+}
+
+/* Buttons */
+.button-primary,
+.header-email {
+    color: #ffffff;
+    background: #587b69;
+}
+
+.button-primary:hover,
+.header-email:hover {
+    background: #6c917d;
+}
+
+.button-outline {
+    color: #ffffff;
+    background: #304f68;
+    border-color: var(--border);
+}
+
+.button-outline:hover {
+    color: #ffffff;
+    background: #405d75;
+}
+
+/* Tags and icons */
+.note,
+.award-icon {
+    color: #ffffff;
+    background: var(--secondary);
+}
+
+/* Portrait */
+.portrait {
+    background: #304f68;
+    color: #ffffff;
+    border-color: var(--border);
+}
+
+.portrait-fallback {
+    color: #ffffff;
+    background: linear-gradient(
+        145deg,
+        #405d75,
+        #263f55
+    );
+}
+
+/* Contact section */
+.contact {
+    background: #203648;
+    color: #ffffff;
+}
+
+.contact .eyebrow,
+.contact-label,
+.contact-footer {
+    color: #e2eaf0;
+}
+
+.contact-card {
+    border-color: rgba(255,255,255,0.22);
+}
+
+.contact-card:hover {
+    background: rgba(255,255,255,0.09);
+}
+
+/* Decorative elements */
+.heading-rule,
+.points li::before {
+    background: rgba(255,255,255,0.55);
+}
+
+.timeline-dot {
+    background: #8eaa96;
+}
+
+.timeline-dot,
+.tinted .timeline-dot {
+    box-shadow: 0 0 0 5px var(--muted-bg);
+}
   </style>
 </head>
 <body>
